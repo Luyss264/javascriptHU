@@ -17,4 +17,4 @@ if (edadNumber < 18){
 } else {
     // Si la condición no se cumple (18 o más), se ejecuta este plan B.
     alert(`Hola ${nombre}, eres mayor de edad`)
-    }
+}
