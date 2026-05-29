@@ -1,0 +1,10 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Cuaderno",
+      "precio": 3.50,
+      "descripcion": "Cuaderno de 100 hojas"
+    }
+  ]
+}
