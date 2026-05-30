@@ -5,26 +5,41 @@ Aplicacion para agregar, editar y eliminar productos usando DOM, Local Storage y
 ## Archivos
 
 ```
-index.html  -> estructura de la pagina
-style.css   -> estilos
-app.js      -> toda la logica
-db.json     -> base de datos para JSON Server
+index.html   -> estructura de la pagina
+style.css    -> estilos
+app.js       -> toda la logica
+db.json      -> base de datos para JSON Server
+package.json -> dependencias y scripts
 ```
 
 ## Como correrlo
 
-Abre `index.html` en el navegador. Funciona sin servidor para agregar, editar y eliminar.
-
-Para los botones de API, corre esto en la terminal dentro de la carpeta:
+Instala las dependencias una sola vez:
 
 ```
-npx json-server --watch db.json --port 3000
+npm install
 ```
+
+Luego inicia el servidor:
+
+```
+npm start
+```
+
+Esto levanta la API en http://localhost:3000. Abre index.html en el navegador.
+
+## Metodos HTTP usados
+
+| Funcion     | Metodo | Ruta                    |
+|-------------|--------|-------------------------|
+| httpGet     | GET    | /productos              |
+| httpPost    | POST   | /productos              |
+| httpPut     | PUT    | /productos/:id          |
+| httpDelete  | DELETE | /productos/:id          |
 
 ## Conceptos usados
 
-- DOM: createElement, appendChild, innerHTML
-- Local Storage: setItem, getItem, JSON.stringify, JSON.parse
-- Fetch API con async/await y try/catch
-- CRUD: GET, POST, PUT, DELETE
-- Validacion de formulario
+- DOM: createElement, appendChild
+- Local Storage: setItem, getItem
+- Fetch con async/await y try/catch
+- CRUD completo con JSON Server

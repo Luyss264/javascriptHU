@@ -1,10 +1,16 @@
 {
   "productos": [
     {
-      "id": 1,
       "nombre": "Cuaderno",
-      "precio": 3.50,
-      "descripcion": "Cuaderno de 100 hojas"
+      "precio": 3.5,
+      "descripcion": "Cuaderno de 100 hojas",
+      "id": 2
+    },
+    {
+      "nombre": "hola",
+      "precio": 34,
+      "desc": "44",
+      "id": 3
     }
   ]
 }

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Productos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Productos</h1>
+
+  <input type="text"   id="inputNombre" placeholder="Nombre" />
+  <input type="number" id="inputPrecio" placeholder="Precio" />
+  <input type="text"   id="inputDesc"   placeholder="Descripcion" />
+  <button onclick="agregarProducto()">Agregar</button>
+  <p id="mensaje"></p>
+
+  <ul id="lista"></ul>
+
+  <button onclick="httpGet()">Cargar desde API</button>
+
+  <script src="app.js"></script>
+</body>
+</html>
